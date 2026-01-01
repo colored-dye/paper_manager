@@ -1,0 +1,59 @@
+{
+  "6d60b4072319": {
+    "id": "6d60b4072319",
+    "title": "Paper A: Machine Learning Basics",
+    "authors": [
+      "Author A"
+    ],
+    "year": 2021,
+    "doi": null,
+    "url": null,
+    "bibtex": null,
+    "abstract": null,
+    "flags": [],
+    "categories": [
+      "AI"
+    ],
+    "notes": "",
+    "pdf_filename": null,
+    "added_date": "2026-01-01T19:07:21.389779"
+  },
+  "fb31a4a87603": {
+    "id": "fb31a4a87603",
+    "title": "Paper B: Deep Learning Advanced",
+    "authors": [
+      "Author B"
+    ],
+    "year": 2022,
+    "doi": null,
+    "url": null,
+    "bibtex": null,
+    "abstract": null,
+    "flags": [],
+    "categories": [
+      "ML"
+    ],
+    "notes": "",
+    "pdf_filename": null,
+    "added_date": "2026-01-01T19:07:21.389966"
+  },
+  "dca4d99d8c58": {
+    "id": "dca4d99d8c58",
+    "title": "Paper C: Neural Networks Architectures",
+    "authors": [
+      "Author C"
+    ],
+    "year": 2023,
+    "doi": null,
+    "url": null,
+    "bibtex": null,
+    "abstract": null,
+    "flags": [],
+    "categories": [
+      "DL"
+    ],
+    "notes": "",
+    "pdf_filename": null,
+    "added_date": "2026-01-01T19:07:21.390126"
+  }
+}
